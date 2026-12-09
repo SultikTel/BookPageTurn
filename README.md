@@ -1,10 +1,10 @@
+📺 **Full Video Tutorial & Setup Guide:** [Watch on YouTube](https://youtu.be/YxYzs4qjH9E)
+
 # Unity UI Page Flip
 
 A customizable 2D page-flipping system for Unity UI, featuring smooth page-turn animations, realistic page folding, and support for both left-to-right and right-to-left navigation.
 
 ## Features
-
-
 
 - **2D Page Folding** — Simulates page folding using geometric calculations and UI masking.
 - **Smooth Page Animations** — Pages smoothly complete or cancel their flip depending on the release position.
@@ -15,8 +15,7 @@ A customizable 2D page-flipping system for Unity UI, featuring smooth page-turn 
 - **Canvas Support** — Supports Screen Space Overlay, Screen Space Camera, and World Space Canvas modes.
 
 ## Demo
-
-https://github.com/user-attachments/assets/08089eff-7faa-428a-afc4-f5539ae6b07e
+https://github.com/user-attachments/assets/17e63d6d-16ff-490d-b84c-186c3c9367c9
 
 ## Installation
 
